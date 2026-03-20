@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>Login system</title>
+        <style>
+            body{
+                font-family: Arial;
+                text-align: center;
+                margin-top: 50px;
+            }
+            .box{
+                border: 1px solid black;
+                padding: 20px;
+                display: inline-block;
+                box-shadow: 0 0 10px rgba(0,0,0,1);
+                background-color: aquamarine;
+                border-radius: 10%;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box">
+        <h2>Login system</h2>
+        <lable>Username:</lable>
+        <input type="text" id="username" placeholder="enter your username"><br><br>
+        <label>Password:</label>
+        <input type="password" id="password" placeholder="enter your password"><br><br>
+        <button onclick="Login()">Login</button>    
+        <p id="message"></p> 
+        </div>
+        <script>
+            function Login() {
+                let username = document.getElementById("username").value;
+                let password = document.getElementById("password").value
+                if (username==="admin"&&password==="1234") {
+                    message="login successful"
+                }
+                else{
+                    message = "Invalid credentials"
+                }
+                document.getElementById("message").innerText= message
+            }
+        </script>
+    </body>
+</html>

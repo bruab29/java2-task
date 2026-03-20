@@ -1,0 +1,62 @@
+<html>
+    <head>
+        <title>grade calculator</title>
+    </head>
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .box{
+            border: 1px solid #ccc;
+            padding: 20px;
+            display: inline-block;
+            background-color: #547c89;
+            border-radius: 10%;
+        }
+    </style>
+    <body>
+        <div class="box">
+            <h2>Grade calculator</h2>
+            <input type="number" id="mark" placeholder="enter your mark"><br><br>
+            <button onclick="getgrade()">Get grade</button>
+            <p id="grade"></p>
+        </div>
+        <script>
+            function getgrade() {
+                let inputbox = document.getElementById("mark");
+                let value= inputbox.value;
+                let mark = Number(value);
+                let grade;
+
+                if (mark>=90) {
+                    message = "A+"
+                }
+                else if(mark>=85){
+                    message="A"
+                }
+                else if(mark>=80){
+                    message="A-"
+                }
+                else if(mark>= 75){
+                    message="B+"
+                }
+                else if(mark>=70){
+                    message = "B"
+                }
+                else if(mark>=65){
+                    message="B-"
+                }
+                else if(mark>=60){
+                    message="C+"
+                }
+                 else {
+                    message="F"
+                }
+                document.getElementById("grade").innerHTML=message
+
+            }
+        </script>
+    </body>
+</html>
